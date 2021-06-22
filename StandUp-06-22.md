@@ -1,1 +1,1 @@
-We discussed our projects, assigned rooms, and my blocker was finding enough time to work on project. -Munib Khan
+We discussed our projects, assigned rooms, and my blocker was finding enough time to work on project. -Munib Khan [standup 06/22](https://github.com/210614-JavaFS/Vanquish-CSharp-ProjB/wiki/StandUp-06-22/_edit)

@@ -1,0 +1,1 @@
+We discussed our projects, assigned rooms, and my blocker was finding enough time to work on project. -Munib Khan

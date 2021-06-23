@@ -3,6 +3,6 @@
 
 -Tremaine created my object for my room class did a pull request to add my room, blocker currently still working on how the player navigates throughout the room. <br>
 
--Finished implementing basic Interface system where user can interact with exits and room objects. Each room has 2 objects to them. Today's goal is to implement our code together.
+-Finished implementing basic Interface system where user can interact with exits and room objects. Each room has 2 objects to them. Today's goal is to implement our code together. -Jack <br>
 
 

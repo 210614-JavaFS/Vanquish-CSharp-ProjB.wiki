@@ -5,4 +5,6 @@
 
 -Finished implementing basic Interface system where user can interact with exits and room objects. Each room has 2 objects to them. Today's goal is to implement our code together. -Jack <br>
 
+-Currently working on my room, still need to create an object, and find a way to make my features compatible with the full project. -Darnell <br>
+
 

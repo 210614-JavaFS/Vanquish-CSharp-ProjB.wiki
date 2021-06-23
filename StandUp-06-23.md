@@ -1,0 +1,2 @@
+-Almost finished project, plan to upload to GitHub today, and do a pull request for my room. No blockers currently.
+- Munib Khan [standup 06/23](https://github.com/210614-JavaFS/Vanquish-CSharp-ProjB/wiki/_new)

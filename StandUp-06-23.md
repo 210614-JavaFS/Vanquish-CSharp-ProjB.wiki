@@ -7,4 +7,4 @@
 
 -Currently working on my room, still need to create an object, and find a way to make my features compatible with the full project. -Darnell <br>
 
-
+- Working on the project, and finished the dinning room with two objects. Blockers on java syntax. - Ling <br>

@@ -1,6 +1,6 @@
 Welcome to the Vanquish-CSharp-ProjB wiki!
 
-standup 06/21 [here]()
+standup 06/21 [here]() - Empty for now
 
 standup 06/22 [here](https://github.com/210614-JavaFS/Vanquish-CSharp-ProjB/wiki/StandUp-06-22)
 
@@ -8,5 +8,5 @@ standup 06/23 [here](https://github.com/210614-JavaFS/Vanquish-CSharp-ProjB/wiki
 
 standup 06/24 [here](https://github.com/210614-JavaFS/Vanquish-CSharp-ProjB/wiki/Standup-24-06-2021)
 
-standup 06/25 [here]()
+standup 06/25 [here]() - update add new page and link page here 
 

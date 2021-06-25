@@ -8,5 +8,5 @@ standup 06/23 [here](https://github.com/210614-JavaFS/Vanquish-CSharp-ProjB/wiki
 
 standup 06/24 [here](https://github.com/210614-JavaFS/Vanquish-CSharp-ProjB/wiki/Standup-24-06-2021)
 
-standup 06/25 [here]() - add new page and link page here 
+standup 06/25 [here](https://github.com/210614-JavaFS/Vanquish-CSharp-ProjB/wiki/Stand-6-25) 
 

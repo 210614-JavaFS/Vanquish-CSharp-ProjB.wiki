@@ -1,6 +1,6 @@
 #Achievement and Improvement
 
-Billy-
+Billy- We manage to avoid a lot of merge conflicts by working on our custom pages and not touching other peoples files.
 
 Raquel- Working more as a group to understand the project.
 

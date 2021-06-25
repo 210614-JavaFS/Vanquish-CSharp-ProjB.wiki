@@ -1,0 +1,1 @@
+Touched on final notes and brushups on the yogaroom for the team project - Hassan

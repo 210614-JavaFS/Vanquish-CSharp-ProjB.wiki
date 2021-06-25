@@ -4,10 +4,12 @@ Billy- We manage to avoid a lot of merge conflicts by working on our custom page
 
 Raquel- Working more as a group to understand the project.
 
-munib-
+munib- We all did well overall and the project works came out well. 
 
 ling-
 
 Tremaine- Need more time to add more features to the room and object that the player interacts with. 
 
 Darnell-
+
+Jack- We need to slow down things to make sure we all know the logic and so members are in the same level of understanding. 

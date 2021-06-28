@@ -1,0 +1,15 @@
+Billly Toledo-Went over notes and study guide. No blockers.
+
+Tremaine Mcintosh- Reviewed notes and learned contents. No blockers.
+
+Mohd Hassan- Went over lecture vides, reviewed git commands and Java.
+
+Darnell- Studying and no blockers. 
+
+Raquel Moura - Reviewed materials. Blockers included hard to study with extreme weather.
+
+Ling Ge Zeng- Reviewd material and videos. No blockers.
+
+Jack Phan- 
+
+Munib Khan- Expanded project, reviewed material, no blockers.

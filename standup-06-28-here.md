@@ -8,8 +8,8 @@ Darnell- Studying and no blockers.
 
 Raquel Moura - Reviewed materials. Blockers included hard to study with extreme weather.
 
-Ling Ge Zeng- Reviewd material and videos. No blockers.
+Ling Ge Zeng- Reviewed material and videos. No blockers.
 
-Jack Phan- 
+Jack Phan- Go over study guide. Went over terms. No blockers.
 
 Munib Khan- Expanded project, reviewed material, no blockers.
